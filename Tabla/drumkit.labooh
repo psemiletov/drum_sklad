@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+
+    <!-- Bayan (left): open bass -->
+    <sample name="ge" note="36" no_velocity="on">130406__mmiron__ghe.wav, 130405__mmiron__ghe_2.wav, 130404__mmiron__ghe_3.wav, 130411__mmiron__ghe_4.wav, 130410__mmiron__ghe_5.wav, 130409__mmiron__ghe_6.wav, 130408__mmiron__ghe_7.wav, 130414__mmiron__ghe_8.wav</sample>
+
+    <!-- Bayan (left): closed / palm -->
+    <sample name="ka" note="37" no_velocity="on">130413__mmiron__ke.wav, 130424__mmiron__ke_2.wav, 130423__mmiron__ke_3.wav</sample>
+
+    <!-- Bayan (left): pack-specific accent (dhec) -->
+    <sample name="ge_dhec" note="38" no_velocity="on">130407__mmiron__dhec.wav</sample>
+
+    <!-- Dayan (right): open edge -->
+    <sample name="na" note="39" no_velocity="on">130422__mmiron__na-open.wav, 130421__mmiron__na.wav, 130428__mmiron__na_sharp.wav</sample>
+
+    <!-- Dayan (right): resonant tone -->
+    <sample name="tu" note="40" no_velocity="on">130416__mmiron__tun.wav, 130419__mmiron__tun_2.wav, 130420__mmiron__tun_3.wav</sample>
+
+    <!-- Dayan (right): closed / finger -->
+    <sample name="te" note="41" no_velocity="on">130429__mmiron__te.wav, 130418__mmiron__te_2.wav</sample>
+
+    <!-- Dayan (right): middle-finger variant -->
+    <sample name="ti" note="42" no_velocity="on">130415__mmiron__te_middlefinger.wav</sample>
+
+    <!-- Dayan (right): pack variant (te_ne) -->
+    <sample name="te_alt" note="43" no_velocity="on">130417__mmiron__te_ne.wav</sample>
+
+    <!-- Dayan (right): short / rim-like -->
+    <sample name="re" note="44" no_velocity="on">130427__mmiron__re.wav</sample>
+
+    <!-- Dayan (right): dry / ta family -->
+    <sample name="ta" note="45" no_velocity="on">130426__mmiron__tas.wav, 130425__mmiron__tas_2.wav, 130430__mmiron__tas_3.wav</sample>
+
+</root>
