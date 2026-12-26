@@ -7,3 +7,31 @@ You can find this pack online at: https://freesound.org/people/mmiron/packs/8162
 
 Licenses in this Pack:
 Creative Commons 0: http://creativecommons.org/publicdomain/zero/1.0/
+
+
+te.wav - Closed stroke te on a tabla.
+tas_3.wav - Closed stroke tas on a tabla
+na_sharp.wav - A sharper variant of a na stroke on the right tabla drum, dayan.
+re.wav - Closed stroke re on a tabla.
+tas.wav - Closed stroke tas on a tabla.
+tas_2.wav - Closed stroke tas on a tabla.
+na-open.wav - A more open variant of the ringing stroke na on the right tabla drum, dayan
+na.wav - Ringing stroke na on the tabla right drum, dayan.
+ke_2.wav - Closed stroke ke on a tabla
+ke_3.wav - Closed stroke ke on a tabla
+te_2.wav - Closed stroke te on a tabla
+tun_3.wav - Ringing stroke tun on the right tabla drum, dayan.
+te_(ne).wav - Closed stroke te, which can be easily seen as a ne stroke.
+tun_2.wav - Ringing stroke tun on the right tabla drum, dayan.
+te_middlefinger.wav - Closed stroke te on a tabla.
+ke.wav - Closed stroke ke on a tabla
+ghe_8.wav - Bass stroke ghe on a tabla.
+tun.wav - Ringing stroke tun on the right drum, dayan.
+ghe_6.wav - Bass stroke ghe on a tabla.
+ghe_5.wav - Bass stroke ghe on a tabla
+ghe_7.wav - Bass stroke ghe on a tabla.
+ghe_4.wav - bass stroke ghe on a tabla
+ghe_2.wav - Bass stroke ghe on a tabla
+dhec.wav - The closed stroke dhec on a tabla
+ghe.wav - Bass stroke ghe on a tabla
+ghe_3.wav - Bass stroke ghe on a tabla

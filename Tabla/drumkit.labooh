@@ -23,7 +23,7 @@
     <sample name="ti" note="42" no_velocity="on">130415__mmiron__te_middlefinger.wav</sample>
 
     <!-- Dayan (right): pack variant (te_ne) -->
-    <sample name="te_alt" note="43" no_velocity="on">130417__mmiron__te_ne.wav</sample>
+    <sample name="te_ne" note="43" no_velocity="on">130417__mmiron__te_ne.wav</sample>
 
     <!-- Dayan (right): short / rim-like -->
     <sample name="re" note="44" no_velocity="on">130427__mmiron__re.wav</sample>
